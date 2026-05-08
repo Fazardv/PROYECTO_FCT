@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main { 
+    flex: 1; 
+    background-color: #8ceabb; 
+    background-size: cover;
+}
+
+.encabezado-principal{
+    background-color: white;
+    top:0;
+    position: sticky;
+
+}
+
+.barra-superior {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    border-bottom: 1px solid #000;
+}
+.Titulo {
+    margin: 0 auto;
+}
+
+.Titulo a:hover {
+    color:#4c4eb8;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+.barra-navegacion{
+    background-color: #00AEEF;
+}
+
+.nav-lista {
+    display: flex;
+    align-items: center;
+    list-style: none; 
+    justify-content:center;
+    padding: 10px 20px;
+    gap: 120px;
+}
+
+.nav-lista a {
+    text-decoration: none;
+    color:#000;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 0; 
+}
+
+.nav-lista a:hover {
+    color:#FFFFFF;
+}
+
+.eventos {
+    background-color: #87ebc5;
+    padding: 40px 10% ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contenedor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+h1 {
+    color: #000;
+    margin-bottom: 20px;
+    
+}
+
+.evento {
+    background-image: url('pngtree-patterned-glass-texture-creates-an-abstract-transparent-background-overlay-png-image_15235689.png');
+    background-size: cover;
+    display: flex; 
+    width: 100%;
+    min-height: 200px;
+    overflow: hidden;
+}
+
+.imagen {
+    width: 30%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+.contenido {
+    padding: 20px;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.informacion-evento {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.pie-principal{
+    background-color: #00AEEF;
+    border-top: 1px solid #ddd;
+    padding: 40px 20px 20px;
+}
+
+.columnas-pie {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #eee;
+}
+
+.informacion-columna {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 150px;
+}
+
+.informacion-columna h3 {
+    color: #000000; 
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.informacion-columna a {
+    text-decoration: none;
+    color: #444444;
+    font-size: 0.9rem;
+}
+
+.informacion-columna a:hover {
+    color:white
+}
+.copyright {
+    font-size: 0.75rem;
+    color: #000;
+}

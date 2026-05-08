@@ -1,0 +1,158 @@
+ <article class="evento">
+                <div class="imagen">
+                    <img src="https://imgs.search.brave.com/Jrch7fEdAch9gV_T3kGBS2UNRSkeUtXOIcrHP1PmNnk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4t/My5leHBhbnNpb24u/bXgvZGltczQvZGVm/YXVsdC83MzA2ZjVj/LzIxNDc0ODM2NDcv/c3RyaXAvdHJ1ZS9j/cm9wLzEzMjd4Nzkx/KzArMC9yZXNpemUv/MTIwMHg3MTUhL2Zv/cm1hdC93ZWJwL3F1/YWxpdHkvNjAvP3Vy/bD1odHRwczovL2Nk/bi0zLmV4cGFuc2lv/bi5teC9jMS82YS82/M2RlZTE1ODQ1ODA4/ZjBhNWQ4YzM1MWQ3/YThjL2Vjb25vbWlh/LWNpcmN1bGFyLmpw/Zw" width="180px" alt="conferencia Futuro Circular 2026">
+                </div>
+                <div class="contenido">
+                    <h2>Futuro Circular 2026</h2>
+                    <p class="resumen-evento">Esta conferencia se centra en el cambio de modelo económico y es ideal 
+                        como evento destacado en el carrusel de inicio.</p>
+                    <div class="informacion-evento">
+                        <p class="categoria"><b>Categoria:</b> Conferencia</p>
+                        <p class="organizador"><b>Organizador:</b> Instituto de Economía Circular (IEC)</p>
+                        <p class="descripcion"><b>Descripcion:</b> Un encuentro con expertos internacionales para
+                        debatir sobre cómo las empresas pueden eliminar los residuos desde el diseño.</p>
+                        <p class="time"><b>Fecha:</b> 15 de mayo 2026</p>
+                        <p class="duracion"><b>Duracion: </b>6 horas aproximadas(9:00 - 15:00)</p>
+                        <p class="ubicacion"><b>Ubicacion: </b>Online (Vía Zoom)</p>
+                    </div>
+                </div>
+            </article>
+
+            <!--Evento 2-->
+            <article class="evento">
+                <div class="imagen">
+                    <img src="https://imgs.search.brave.com/xRsWogYCnoEaFyKv7BepmLCQbMsxkbwXqBSmS3GL4Y0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/aGlydWJvLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyMC8x/MC9oYWNlci1odWVy/dG8tZW4tdGVycmF6/YS5qcGc" width="180px" alt="conferencia Futuro Circular 2026">
+                </div>
+                <div class="contenido">
+                    <h2>Huerto Urbano en Terrazas</h2>
+                    <p class="resumen-evento">Una actividad de campo que requiere gestión de voluntarios y logística de ubicación exterior.</p>
+                    <div class="informacion-evento">
+                        <p class="categoria"><b>Categoria:</b> Actividad Ecológica.</p>
+                        <p class="organizador"><b>Organizador:</b> Asociación "Verde en la Ciudad".</p>
+                        <p class="descripcion"><b>Descripcion:</b> Aprende a cultivar tus propios alimentos en espacios 
+                            reducidos. Incluye kit de semillas orgánicas para los asistentes.</p>
+                        <p class="time"><b>Fecha:</b> 22 de mayo de 2026</p>
+                        <p class="duracion"><b>Duracion: </b>3 horas aproximadas (10:00 - 13:00)</p>
+                        <p class="ubicacion"><b>Ubicacion: </b>Centro Comunitario "La Alameda", Calle Mayor 12, Talavera.</p>
+                    </div>
+                </div>
+            </article>
+
+            <!--Evento 3-->
+            <article class="evento">
+                <div class="imagen">
+                    <img src="https://www.iagua.es/sites/default/files/styles/thumbnail-830x455/public/water-research.jpg?itok=5kc_DUYE" width="180px" alt="conferencia Futuro Circular 2026">
+                </div>
+                <div class="contenido">
+                    <h2>Reforestación del Ribera</h2>
+                    <p class="resumen-evento">Esta conferencia se centra en el cambio de modelo económico y es ideal 
+                        como evento destacado en el carrusel de inicio.</p>
+                    <div class="informacion-evento">
+                        <p class="categoria"><b>Categoria:</b> Actividad Ecológica.</p>
+                        <p class="organizador"><b>Organizador:</b> Fundación EcoBosque.</p>
+                        <p class="descripcion"><b>Descripcion:</b> Jornada de plantación de especies autóctonas
+                             para recuperar el ecosistema del río. Se recomienda traer ropa cómoda y agua./p>
+                        <p class="time"><b>Fecha:</b> 05 de junio de 2026</p>
+                        <p class="duracion"><b>Duracion</b>5 horas (08:30 - 13:30).</p>
+                        <p class="ubicacion"><b>Ubicacion: </b>Parque Lineal del Río, Sector Norte (Punto de encuentro: Puerta de Hierro)</p>
+                    </div>
+                </div>
+            </article>
+
+            <!--Evento 4-->
+            <article class="evento">
+                <div class="imagen">
+                    <img src="https://media.istockphoto.com/id/1093658112/es/foto/reciclaje-creativo.jpg?s=1024x1024&w=is&k=20&c=1Jz4cQmQ9z-nwfBeA34GT3cIQ-eZce-R0fBH0mVYe5c=" width="180px" alt="conferencia Futuro Circular 2026">
+                </div>
+                <div class="contenido">
+                    <h2>Reciclaje Creativo y Upcycling</h2>
+                    <p class="resumen-evento">Esta conferencia se centra en el cambio de modelo económico y es ideal 
+                        como evento destacado en el carrusel de inicio.</p>
+                    <div class="informacion-evento">
+                        <p class="categoria"><b>Categoria:</b> Conferencia</p>
+                        <p class="organizador"><b>Organizador:</b> Instituto de Economía Circular (IEC)</p>
+                        <p class="descripcion"><b>Descripcion:</b> Un encuentro con expertos internacionales para
+                        debatir sobre cómo las empresas pueden eliminar los residuos desde el diseño.</p>
+                        <p class="time"><b>Fecha:</b> 15 de mayo 2026</p>
+                        <p class="duracion"><b>Duracion</b>6 horas aproximadas(9:00 - 15:00)</p>
+                        <p class="ubicacion"><b>Ubicacion: </b>Online (Vía Zoom)</p>
+                    </div>
+                </div>
+            </article>
+
+             <!--Evento 5-->
+            <article class="evento">
+                <div class="imagen">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=500" width="180px" alt="Taller de Energía Solar">
+                </div>
+                <div class="contenido">
+                    <h2>Paneles Solares Caseros</h2>
+                    <p class="resumen-evento">Aprende a montar pequeños sistemas fotovoltaicos para reducir el consumo eléctrico en el hogar de forma sencilla.</p>
+                    <div class="informacion-evento">
+                        <p class="categoria"><b>Categoria:</b> Taller</p>
+                        <p class="organizador"><b>Organizador:</b> Soluciones Sostenibles S.L.</p>
+                        <p class="descripcion"><b>Descripcion:</b> Taller práctico sobre montaje de placas solares de baja potencia y mantenimiento de baterías.</p>
+                        <p class="time"><b>Fecha:</b> 12 de junio 2026</p>
+                        <p class="duracion"><b>Duracion: </b>4 horas (16:00 - 20:00)</p>
+                        <p class="ubicacion"><b>Ubicacion: </b>Centro Cívico El Arca, Aula 3</p>
+                    </div>
+                </div>
+            </article>
+            <!--Evento 6-->
+
+            <article class="evento">
+                <div class="imagen">
+                    <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=500" width="180px" alt="Limpieza de Playas">
+                </div>
+                <div class="contenido">
+                    <h2>Limpieza Colectiva de Costas</h2>
+                    <p class="resumen-evento">Jornada de voluntariado para la recogida selectiva de plásticos y residuos en el entorno marítimo local.</p>
+                    <div class="informacion-evento">
+                        <p class="categoria"><b>Categoria:</b> Actividad Ecológica</p>
+                        <p class="organizador"><b>Organizador:</b> Proyecto Océano Limpio</p>
+                        <p class="descripcion"><b>Descripcion:</b> Actividad comunitaria para concienciar sobre el impacto de los microplásticos en nuestra fauna.</p>
+                        <p class="time"><b>Fecha:</b> 28 de junio 2026</p>
+                        <p class="duracion"><b>Duracion: </b>5 horas (08:30 - 13:30)</p>
+                        <p class="ubicacion"><b>Ubicacion: </b>Playa de Poniente (Punto de encuentro)</p>
+                    </div>
+                </div>
+            </article>
+            <!--Evento 7-->
+
+            <article class="evento">
+                <div class="imagen">
+                    <img src="https://images.unsplash.com/photo-1591193686104-fddbaaf28b7e?q=80&w=500" width="180px" alt="Moda Sostenible">
+                </div>
+                <div class="contenido">
+                    <h2>Moda Ética y Zero Waste</h2>
+                    <p class="resumen-evento">Conferencia sobre el impacto de la industria textil y las alternativas de consumo responsable y slow-fashion.</p>
+                    <div class="informacion-evento">
+                        <p class="categoria"><b>Categoria:</b> Conferencia</p>
+                        <p class="organizador"><b>Organizador:</b> Asociación Textil Verde</p>
+                        <p class="descripcion"><b>Descripcion:</b> Expertos en diseño hablarán sobre cómo elegir materiales que no dañen el medio ambiente.</p>
+                        <p class="time"><b>Fecha:</b> 10 de julio 2026</p>
+                        <p class="duracion"><b>Duracion: </b>3 horas (17:00 - 20:00)</p>
+                        <p class="ubicacion"><b>Ubicacion: </b>Auditorio Municipal</p>
+                    </div>
+                </div>
+            </article>
+            <!--Evento 8-->
+
+            <article class="evento">
+                <div class="imagen">
+                    <img src="https://images.unsplash.com/photo-1585822310410-449e7b39922e?q=80&w=500" width="180px" alt="Compostaje Urbano">
+                </div>
+                <div class="contenido">
+                    <h2>Maestría en Compostaje</h2>
+                    <p class="resumen-evento">Convierte tus residuos orgánicos de cocina en abono de alta calidad para tus plantas de forma inodora.</p>
+                    <div class="informacion-evento">
+                        <p class="categoria"><b>Categoria:</b> Taller</p>
+                        <p class="organizador"><b>Organizador:</b> BioAbasto Comunitario</p>
+                        <p class="descripcion"><b>Descripcion:</b> Aprende la técnica del compostaje en pisos pequeños usando vermicomposteras de interior.</p>
+                        <p class="time"><b>Fecha:</b> 25 de julio 2026</p>
+                        <p class="duracion"><b>Duracion: </b>2.5 horas (11:00 - 13:30)</p>
+                        <p class="ubicacion"><b>Ubicacion: </b>Huerto Urbano Esperanza</p>
+                    </div>
+                </div>
+            </article>
+        </section>

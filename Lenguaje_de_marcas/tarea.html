@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artes Misticas Disponibles</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="encabezado-principal">
+        <div class="barra-superior">
+            <div class="logo-area">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8tUp_eZm3-jwgXde18JKFlbB8cpci1elJ4g&s" width="60px">
+                <h2>Arcanum</h2>
+                <p>La academia de las artes misticas de <b><i>Mordenkainen</i></b></p>
+            </div>
+
+            <div class="area-login">
+                <a href="#" class="login-link">Inicio de sesión / Registro</a>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGTYKFv1wBfJPsmPV4VcuAp1ANjV85EFSbOQ&s" width="35px" />
+            </div>
+        </div>
+
+        <nav class="navegacion">
+            <ul class="nav-list">
+                <li><a href="#"><img src="data:image/png;base64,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" width="30px" /> Inicio</a></li>
+                <li><a href="#" class="active"><img src="https://preview.redd.it/kf0xb3u9rgnz.jpg?width=640&crop=smart&auto=webp&s=459531f89ce447398c5ed9b41f7b16ba77bab431" width="50px" /> Cursos</a></li>
+
+                <li><a href="#"><img src="data:image/png;base64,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" width="25px" />Empleo</a></li>
+
+                <li><a href="#"><img src="data:image/png;base64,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" width="30px" />Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="todo-contenido">
+
+        <h1>Escuelas disponibles</h1>
+
+        <section class="seleccion-filtros">
+            <form class="los-filtros">
+                <div class="input-group">
+                    <label for="nombre-curso">Nombre:</label>
+                    <input placeholder="Nombre de la escuela">
+                </div>
+
+                <div class="input-group">
+                    <label for="orden">Orden:</label>
+                    <select id="seleccion">
+                        <option>Puntuación ascendente</option>
+                        <option>Puntuación descendente</option>
+                        <option>Más recientes</option>
+                    </select>
+                </div>
+
+                <button type="button" class="filtro-boton">Filtrar</button>
+            </form>
+        </section>
+
+        <section class="curso">
+            <article class="curso-cuadro">
+                <div class="imagen"><img src="https://preview.redd.it/8mzvp4tkeik71.jpg?auto=webp&s=35949ce9a1daa9167cb6a2c57ab89b8aa6fffb1f" width="180px" /></div>
+                <div class="contenido">
+                    <h2>🛡️ABJURACIÓN🛡️</h2>
+                    <p class="description">Aprenderás a no morir tan rapido, protegete con escudos, armaduras de magos, absorber elementos y demás!!</p>
+                    <div class="informacion">
+                        <span class="tiempo">Duración: <strong>7 lunas</strong></span>
+                        <div class="valoracion">
+                            <strong>4,8 📖📖📖📖📚</strong>
+                            <p>(23.725)</p>
+                        </div>
+                    </div>
+                    <a href="#" class="acceder">Protegete--></a>
+                </div>
+            </article>
+
+            <!-- Tarjeta 2 -->
+            <article class="curso-cuadro">
+                <div class="imagen">
+                    <img src="https://assets.epuzzle.info/puzzle/076/458/original.jpg" width="180px" />
+                </div>
+                <div class="contenido">
+                    <h2>🔥EVOCACIÓN🔥</h2>
+                    <p class="description">Te interesa ser un pirómano(por que un buen ataque es una buena defensa... no? ;) y lanzar saetas de fuego, manos ardientes o proyectiles magicos puede que este sea tu curso
+                    <p>
+                    <div class="informacion">
+                        <p class="tiempo">Duración: <strong>5 lunas</strong></p>
+                        <div class="valoracion">
+                            <strong>3,5 📖📖📖📚📚</strong>
+                            <p>(31.233)</p>
+                        </div>
+                    </div>
+                    <a href="#" class="acceder">Desata tu poder--> </a>
+                </div>
+            </article>
+
+            <!-- Tarjeta 3 -->
+            <article class="curso-cuadro">
+                <div class="imagen">
+                    <img src="https://cdn.shopify.com/s/files/1/0736/8451/7137/files/mirror-image-5e_1000x.webp?v=1709895004" width="180px" />
+                </div>
+                <div class="contenido">
+                    <h2>😵‍💫ILUSIÓN🌀</h2>
+                    <p class="description">Te gusta el arte de engañar...? En este curso puedes encontrar de todo, desde imagen multiple, imagen mayor y hasta espejismo arcano.</p>
+                    <div class="informacion">
+                        <span class="tiempo">Duración: <strong>10 lunas</strong></span>
+                        <div class="valoracion">
+                            <strong>5,0 📖📖📖📖📖</strong>
+                            <p>(17.234)</p>
+
+                        </div>
+                    </div>
+                    <a href="#" class="acceder">Ocultate--></a>
+                </div>
+            </article>
+
+            <!-- Tarjeta 4 -->
+            <article class="curso-cuadro">
+                <div class="imagen">
+                    <img src="https://i.pinimg.com/originals/3c/43/17/3c4317a1a2254833d3f6d2749a3a2ed0.jpg" width="180px" />
+                </div>
+                <div class="contenido">
+                    <h2>NIGROMANCIA</h2>
+                    <p class="description">Te atrae el estar cerca de los muertos?(tranquilo, para gustos colores)Pues quiza esto te interese, manipular la energia vital, lenvantar muertos, imponer maldiciones y muchas cosas mas macabras!!! MUAJAJAJA... ehm...</p>
+                    <div class="informacion">
+                        <span class="tiempo">Duración: <strong>15 lunas</strong></span>
+                        <div class="valoracion">
+                            <strong>2,0 📖📖📚📚📚</strong>
+                            <p>(11.765)</p>
+                        </div>
+                    </div>
+                    <a href="#" class="acceder">Levanta a los muertos--></a>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <footer class="pie-princiap">
+        <div class="columnas-pie">
+            <div class="informacion-columna">
+                <h3>Ayuda</h3>
+                <a href="#">Contacta con nosotros</a>
+            </div>
+            <div class="informacion-columna">
+                <h3>Nosotros</h3>
+                <a href="#">¿Quiénes somos?</a>
+                <a href="#">Noticias</a>
+                <a href="#">Reporte anual</a>
+            </div>
+            <div class="informacion-columna">
+                <h3>Información legal</h3>
+                <a href="#">Términos y condiciones</a>
+                <a href="#">Política de privacidad</a>
+                <a href="#">Aviso legal</a>
+                <a href="#">En verdad no hay informacion legal, solo hay magia</a>
+            </div>
+            <div class="footer-col brand-col">
+                <i class="fa-solid fa-images fa-3x"></i>
+                <h3>Arcanum</h3>
+                <p class="copyright">Copyright © 2012 - 2024<br>Thasa/Mordenkainen®. All rights reserved.</p>
+            </div>
+        </div>
+
+        <div class="botones-inferiores">
+            <div class="disponibilidad">
+                <button class="store-badge">Google Play</button>
+                <button class="store-badge">App Store</button>
+            </div>
+            <div class="idioma">
+                <select>
+                    <option>🇪🇸 Elfico</option>
+                    <option>🇬🇧 Enano</option>
+                </select>
+            </div>
+        </div>
+    </footer>
+
+</body></html>
