@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "69fc70a6c61b888e0305cb15"
+  },
+  "nombre": "Conferencia",
+  "descripcion": "Charlas magistrales sobre sostenibilidad"
+},
+{
+  "_id": {
+    "$oid": "69fc70b0c61b888e0305cb17"
+  },
+  "nombre": "Conferencia",
+  "descripcion": "Charlas magistrales sobre sostenibilidad"
+}]

@@ -1,0 +1,25 @@
+[{
+  "_id": {
+    "$oid": "69fc705dc61b888e0305cb0c"
+  },
+  "nombre": "Juan Pérez",
+  "correo": "juan@example.com",
+  "contrasenia": "1234abc"
+},
+{
+  "_id": {
+    "$oid": "69fc7184c61b888e0305cb19"
+  },
+  "nombre": "EcoGalicia S.L.",
+  "correo": "contacto@ecogalicia.es",
+  "contrasenia": "admin_eco",
+  "telefono": "600123456"
+},
+{
+  "_id": {
+    "$oid": "69fc7225c61b888e0305cb1d"
+  },
+  "nombre": "Marta García",
+  "correo": "marta.garcia@example.com",
+  "contrasenia": "marta2026"
+}]
